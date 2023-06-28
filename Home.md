@@ -22,3 +22,8 @@ The flight information page has been updated to provide you with much more detai
 * and more
 
 ![Flight page](https://i.imgur.com/KjCD6TP.png)
+
+### Airplane Page
+The airplane page has new features, allowing you to better fine tune your search for your next aircraft. Limit the results by the distance of your route, the length of the runway and more. Provides information on how efficient the plane will be based on your criteria. 
+
+![Airplane page](https://i.imgur.com/pW5z6ez.png)
