@@ -12,3 +12,13 @@ Below are the main features of Airline Club Plus
 **Sends a browser notification when oil price drop below $60**
 
 ![Oil price notification](https://i.imgur.com/QEo0Iq8.png)
+
+### New Flight Information
+The flight information page has been updated to provide you with much more detailed information regarding each of your routes. 
+* Break down of load factor by class
+* Cost per pax for each route
+* Cost per flight for each route
+* Cost over time of flight
+* and more
+
+![Flight page](https://i.imgur.com/KjCD6TP.png)
